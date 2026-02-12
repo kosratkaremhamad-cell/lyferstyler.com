@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>A Dangerous Love</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- FIXED BACKGROUND -->
+  <div class="bg"></div>
+
+  <div class="page">
+  <div class="logo-container">
+    <nav class="top-nav">
+      <div class="dropdown">
+        <button class="drop-btn">COLLECTION <span class="arrow">▾</span></button>
+        <div class="dropdown-content">
+          <a href="#digital">DIGITAL ALBUM</a>
+          <a href="#house">HOUSE EDITION</a>
+          <a href="#3093">3093 EDITION</a>
+        </div>
+      </div>
+    </nav>
+    <div class="logo-container">
+  <a href="index.html" class="logo-home-btn"></a>
+    <img src="KYFESHIT.png" alt="Corp Logo" class="logo-img">
+  </a>
+</div>
+  </div>
+
+  <div id="home" class="content-section">
+    <h1>A DANGEROUS LOVE</h1>
+    </div>
+
+    
+  <div id="digital" class="content-section">
+    <h1>DIGITAL ALBUM</h1>
+    <img src="ADLCOVER.jpg" alt="Cover" class="album-display">
+    
+    <!-- AUDIO PLAYER -->
+    <div class="audio-player">
+      <div class="player-info">
+        <div class="now-playing">NOW PLAYING</div>
+        <div class="current-track-name">SELECT A TRACK</div>
+      </div>
+      
+      <div class="player-controls">
+        <button class="control-btn" id="prevBtn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M19 20L9 12L19 4V20Z" fill="currentColor"/>
+            <path d="M7 4H5V20H7V4Z" fill="currentColor"/>
+          </svg>
+        </button>
+        
+        <button class="control-btn play-btn" id="playBtn">
+          <svg class="play-icon" width="32" height="32" viewBox="0 0 24 24" fill="none">
+            <path d="M8 5V19L19 12L8 5Z" fill="currentColor"/>
+          </svg>
+          <svg class="pause-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" style="display: none;">
+            <path d="M6 4H10V20H6V4Z" fill="currentColor"/>
+            <path d="M14 4H18V20H14V4Z" fill="currentColor"/>
+          </svg>
+        </button>
+        
+        <button class="control-btn" id="nextBtn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M5 4L15 12L5 20V4Z" fill="currentColor"/>
+            <path d="M17 4H19V20H17V4Z" fill="currentColor"/>
+          </svg>
+        </button>
+      </div>
+      
+      <div class="progress-container">
+        <span class="time-current">0:00</span>
+        <div class="progress-bar">
+          <div class="progress-fill"></div>
+        </div>
+        <span class="time-total">0:00</span>
+      </div>
+      
+      <!-- VOLUME CONTROL -->
+      <div class="volume-container">
+        <button class="volume-btn" id="volumeBtn">
+          <svg class="volume-high" width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M11 5L6 9H2V15H6L11 19V5Z" fill="currentColor"/>
+            <path d="M15.54 8.46C16.4774 9.39764 17.0039 10.6692 17.0039 11.995C17.0039 13.3208 16.4774 14.5924 15.54 15.53" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M18.36 5.64C20.0914 7.37138 21.0623 9.6887 21.0623 12.1C21.0623 14.5113 20.0914 16.8286 18.36 18.56" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <svg class="volume-low" width="24" height="24" viewBox="0 0 24 24" fill="none" style="display: none;">
+            <path d="M11 5L6 9H2V15H6L11 19V5Z" fill="currentColor"/>
+            <path d="M15.54 8.46C16.4774 9.39764 17.0039 10.6692 17.0039 11.995C17.0039 13.3208 16.4774 14.5924 15.54 15.53" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <svg class="volume-mute" width="24" height="24" viewBox="0 0 24 24" fill="none" style="display: none;">
+            <path d="M11 5L6 9H2V15H6L11 19V5Z" fill="currentColor"/>
+            <path d="M23 9L17 15M17 9L23 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <div class="volume-slider">
+          <div class="volume-bar">
+            <div class="volume-fill"></div>
+          </div>
+        </div>
+        <span class="volume-percent">100%</span>
+      </div>
+    </div>
+    
+    <!-- TRACKLIST -->
+    <div class="tracklist">
+      <div class="track-item" data-track="0" data-src="all day v1 prod.yeat, duli0, lyfe, geogetbands, 1CE.mp3">
+        <span class="track-number">01</span>
+        <span class="track-name">ALL DAY</span>
+        <span class="track-duration">4:28</span>
+        <span class="play-indicator">▶</span>
+      </div>
+      <div class="track-item" data-track="1" data-src="cant love me v3 prod. lyfe, duli0, neile.mp3">
+        <span class="track-number">02</span>
+        <span class="track-name">CAN'T LOVE MË</span>
+        <span class="track-duration">3:05</span>
+        <span class="play-indicator">▶</span>
+      </div>
+      <div class="track-item" data-track="2" data-src="song3.mp3">
+        <span class="track-number">03</span>
+        <span class="track-name">NEON DREAMS</span>
+        <span class="track-duration">3:28</span>
+        <span class="play-indicator">▶</span>
+      </div>
+      <div class="track-item" data-track="3" data-src="song4.mp3">
+        <span class="track-number">04</span>
+        <span class="track-name">ELECTRIC HEART</span>
+        <span class="track-duration">4:01</span>
+        <span class="play-indicator">▶</span>
+      </div>
+      <div class="track-item" data-track="4" data-src="song5.mp3">
+        <span class="track-number">05</span>
+        <span class="track-name">FADE AWAY</span>
+        <span class="track-duration">3:55</span>
+        <span class="play-indicator">▶</span>
+      </div>
+    </div>
+    
+    <!-- HIDDEN AUDIO ELEMENT -->
+    <audio id="audioPlayer"></audio>
+  </div>
+
+  <div id="house" class="content-section">
+    <h1>HOUSE EDITION</h1>
+    <img src="HOUSECOVER.jpg" alt="Cover" class="album-display">
+  </div>
+
+ <div id="3093" class="content-section">
+  <h1>3093 EDITION</h1>
+  <div class="cover-wrapper">
+    <img src="FUTURECOVER.jpg" alt="3093 Album Cover" class="album-display">
+</div>
+
+</div>
+
+<script>
+// AUDIO PLAYER FUNCTIONALITY
+const audio = document.getElementById('audioPlayer');
+const playBtn = document.getElementById('playBtn');
+const prevBtn = document.getElementById('prevBtn');
+const nextBtn = document.getElementById('nextBtn');
+const playIcon = document.querySelector('.play-icon');
+const pauseIcon = document.querySelector('.pause-icon');
+const progressFill = document.querySelector('.progress-fill');
+const progressBar = document.querySelector('.progress-bar');
+const timeCurrent = document.querySelector('.time-current');
+const timeTotal = document.querySelector('.time-total');
+const currentTrackName = document.querySelector('.current-track-name');
+const trackItems = document.querySelectorAll('.track-item');
+
+// VOLUME CONTROLS
+const volumeBtn = document.getElementById('volumeBtn');
+const volumeBar = document.querySelector('.volume-bar');
+const volumeFill = document.querySelector('.volume-fill');
+const volumePercent = document.querySelector('.volume-percent');
+const volumeHigh = document.querySelector('.volume-high');
+const volumeLow = document.querySelector('.volume-low');
+const volumeMute = document.querySelector('.volume-mute');
+
+let currentTrack = 0;
+let isPlaying = false;
+let currentVolume = 1; // Start at 100%
+let isMuted = false;
+
+// TRACK DATA - AUTO-READ FROM HTML
+const tracks = Array.from(trackItems).map(item => ({
+  name: item.querySelector('.track-name').textContent,
+  src: item.getAttribute('data-src')
+}));
+
+// LOAD TRACK
+function loadTrack(index) {
+  currentTrack = index;
+  audio.src = tracks[index].src;
+  currentTrackName.textContent = tracks[index].name;
+  
+  // UPDATE ACTIVE STATE
+  trackItems.forEach((item, i) => {
+    if (i === index) {
+      item.classList.add('active');
+    } else {
+      item.classList.remove('active');
+    }
+  });
+}
+
+// PLAY/PAUSE
+function togglePlay() {
+  if (isPlaying) {
+    audio.pause();
+  } else {
+    audio.play();
+  }
+}
+
+// PLAY NEXT
+function playNext() {
+  currentTrack = (currentTrack + 1) % tracks.length;
+  loadTrack(currentTrack);
+  audio.play();
+}
+
+// PLAY PREVIOUS
+function playPrev() {
+  currentTrack = (currentTrack - 1 + tracks.length) % tracks.length;
+  loadTrack(currentTrack);
+  audio.play();
+}
+
+// FORMAT TIME
+function formatTime(seconds) {
+  const mins = Math.floor(seconds / 60);
+  const secs = Math.floor(seconds % 60);
+  return `${mins}:${secs.toString().padStart(2, '0')}`;
+}
+
+// UPDATE PROGRESS BAR
+function updateProgress() {
+  const percent = (audio.currentTime / audio.duration) * 100;
+  progressFill.style.width = `${percent}%`;
+  timeCurrent.textContent = formatTime(audio.currentTime);
+  timeTotal.textContent = formatTime(audio.duration || 0);
+}
+
+// UPDATE VOLUME DISPLAY
+function updateVolumeDisplay(volume) {
+  volumeFill.style.width = `${volume * 100}%`;
+  volumePercent.textContent = `${Math.round(volume * 100)}%`;
+  
+  // UPDATE ICON
+  volumeHigh.style.display = 'none';
+  volumeLow.style.display = 'none';
+  volumeMute.style.display = 'none';
+  
+  if (volume === 0) {
+    volumeMute.style.display = 'block';
+  } else if (volume < 0.5) {
+    volumeLow.style.display = 'block';
+  } else {
+    volumeHigh.style.display = 'block';
+  }
+}
+
+// SET VOLUME
+function setVolume(volume) {
+  audio.volume = volume;
+  currentVolume = volume;
+  isMuted = false;
+  updateVolumeDisplay(volume);
+}
+
+// TOGGLE MUTE
+function toggleMute() {
+  if (isMuted) {
+    audio.volume = currentVolume;
+    isMuted = false;
+    updateVolumeDisplay(currentVolume);
+  } else {
+    currentVolume = audio.volume;
+    audio.volume = 0;
+    isMuted = true;
+    updateVolumeDisplay(0);
+  }
+}
+
+// SEEK FUNCTIONALITY
+progressBar.addEventListener('click', (e) => {
+  const rect = progressBar.getBoundingClientRect();
+  const percent = (e.clientX - rect.left) / rect.width;
+  audio.currentTime = percent * audio.duration;
+});
+
+// VOLUME SLIDER CLICK & DRAG
+let isVolumeSliding = false;
+
+function handleVolumeChange(e) {
+  const rect = volumeBar.getBoundingClientRect();
+  const percent = (e.clientX - rect.left) / rect.width;
+  setVolume(Math.max(0, Math.min(1, percent)));
+}
+
+volumeBar.addEventListener('mousedown', (e) => {
+  isVolumeSliding = true;
+  handleVolumeChange(e);
+});
+
+document.addEventListener('mousemove', (e) => {
+  if (isVolumeSliding) {
+    handleVolumeChange(e);
+  }
+});
+
+document.addEventListener('mouseup', () => {
+  isVolumeSliding = false;
+});
+
+volumeBar.addEventListener('click', handleVolumeChange);
+
+// VOLUME BUTTON CLICK (MUTE/UNMUTE)
+volumeBtn.addEventListener('click', toggleMute);
+
+// EVENT LISTENERS
+playBtn.addEventListener('click', togglePlay);
+prevBtn.addEventListener('click', playPrev);
+nextBtn.addEventListener('click', playNext);
+
+audio.addEventListener('play', () => {
+  isPlaying = true;
+  playIcon.style.display = 'none';
+  pauseIcon.style.display = 'block';
+});
+
+audio.addEventListener('pause', () => {
+  isPlaying = false;
+  playIcon.style.display = 'block';
+  pauseIcon.style.display = 'none';
+});
+
+audio.addEventListener('timeupdate', updateProgress);
+audio.addEventListener('ended', playNext);
+
+// TRACK ITEM CLICKS
+trackItems.forEach((item, index) => {
+  item.addEventListener('click', () => {
+    loadTrack(index);
+    audio.play();
+  });
+});
+
+// INITIALIZE
+loadTrack(0);
+setVolume(1); // Set to 100% on start
+</script>
+
+</body>
+</html>
